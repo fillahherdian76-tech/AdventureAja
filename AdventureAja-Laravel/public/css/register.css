@@ -1,0 +1,191 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        :root {
+            --yellow: #ffc107;
+            --navy: #101c2c;
+            --panel: #172638;
+            --muted: #aab6c5;
+            --white: #ffffff;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 28px 16px;
+            color: var(--white);
+            background:
+                linear-gradient(rgba(7, 16, 29, .64), rgba(7, 16, 29, .76)),
+                url("../assets/backgrounddashboard.jpg") center/cover fixed;
+        }
+
+        .register-wrapper {
+            width: 100%;
+            max-width: 480px;
+        }
+
+        .brand {
+            display: block;
+            margin-bottom: 22px;
+            text-align: center;
+            color: var(--white);
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: 800;
+        }
+
+        .brand span {
+            color: var(--yellow);
+        }
+
+        .register-card {
+            padding: 34px;
+            background: rgba(23, 38, 56, .94);
+            border: 1px solid rgba(255, 255, 255, .10);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, .3);
+        }
+
+        .register-card h1 {
+            font-size: 26px;
+            margin-bottom: 7px;
+        }
+
+        .subtitle {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        .form-group {
+            margin-bottom: 17px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .input-wrap {
+            position: relative;
+        }
+
+        .input-wrap > i:first-child {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--yellow);
+            font-size: 19px;
+        }
+
+        .input-wrap input {
+            width: 100%;
+            padding: 12px 42px;
+            color: var(--white);
+            background: #0f1b2a;
+            border: 1px solid #344356;
+            border-radius: 9px;
+            outline: none;
+            font-size: 13px;
+        }
+
+        .input-wrap input:focus {
+            border-color: var(--yellow);
+            box-shadow: 0 0 0 3px rgba(255, 193, 7, .10);
+        }
+
+        .input-wrap input::placeholder {
+            color: #7f8da0;
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--muted);
+            cursor: pointer;
+            font-size: 19px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 13px;
+            margin-top: 5px;
+            border: none;
+            border-radius: 9px;
+            background: var(--yellow);
+            color: #182333;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        .submit-btn:hover {
+            background: #ffcf40;
+            transform: translateY(-1px);
+        }
+
+        .message {
+            margin-bottom: 17px;
+            padding: 11px 13px;
+            border-radius: 8px;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .message.error {
+            color: #ffd6d6;
+            background: rgba(220, 53, 69, .15);
+            border: 1px solid rgba(220, 53, 69, .4);
+        }
+
+        .message.success {
+            color: #d5ffe4;
+            background: rgba(40, 167, 69, .15);
+            border: 1px solid rgba(40, 167, 69, .4);
+        }
+
+        .login-text {
+            margin-top: 22px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .login-text a,
+        .back-link {
+            color: var(--yellow);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        @media (max-width: 480px) {
+            .register-card {
+                padding: 25px 20px;
+            }
+
+            .register-card h1 {
+                font-size: 23px;
+            }
+        }
+    
+
