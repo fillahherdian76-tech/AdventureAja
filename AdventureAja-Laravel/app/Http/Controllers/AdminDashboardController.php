@@ -5,7 +5,9 @@ namespace App\Http\Controllers;
 use App\Models\Category;
 use App\Models\Product;
 use App\Models\Transaction;
+use Barryvdh\DomPDF\Facade\Pdf;
 use Illuminate\Contracts\View\View;
+use Symfony\Component\HttpFoundation\Response;
 
 class AdminDashboardController extends Controller
 {
@@ -25,5 +27,15 @@ class AdminDashboardController extends Controller
         return view('admin.product-report', [
             'products' => Product::with('category')->orderBy('id')->get(),
         ]);
+    }
+
+    public function downloadProductReport(): Response
+    {
+        $pdf = Pdf::loadView('admin.product-report-pdf', [
+            'products' => Product::with('category')->orderBy('id')->get(),
+            'printedAt' => now(),
+        ])->setPaper('a4', 'landscape');
+
+        return $pdf->download('laporan-produk-adventureaja.pdf');
     }
 }

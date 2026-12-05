@@ -5,7 +5,7 @@
 <section class="category-section">
     <div class="section-heading"><div><h2>Data Produk</h2><p>Jumlah produk: {{ $products->count() }}</p></div>
         <a href="{{ route('admin.products.create') }}" class="primary-button">+ Tambah Produk</a>
-        <a href="{{ route('admin.products.report') }}" class="primary-button" target="_blank">Cetak PDF</a>
+        <a href="{{ route('admin.products.report.pdf') }}" class="primary-button">Unduh PDF</a>
     </div>
     <div class="table-container"><table class="transaction-table"><thead><tr><th>No.</th><th>Nama Produk</th><th>Kategori</th><th>Harga/Hari</th><th>Stok</th><th>Status</th><th>Aksi</th></tr></thead>
         <tbody>

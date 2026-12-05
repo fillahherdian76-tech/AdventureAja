@@ -27,6 +27,7 @@ Route::middleware(['auth', 'role:user'])->prefix('user')->name('user.')->group(f
 Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->group(function (): void {
     Route::get('/dashboard', [AdminDashboardController::class, 'index'])->name('dashboard');
     Route::get('/products/report', [AdminDashboardController::class, 'productReport'])->name('products.report');
+    Route::get('/products/report/pdf', [AdminDashboardController::class, 'downloadProductReport'])->name('products.report.pdf');
     Route::resource('categories', CategoryController::class)->except(['show']);
     Route::resource('products', ProductController::class);
     Route::get('/transactions', [AdminTransactionController::class, 'index'])->name('transactions.index');
